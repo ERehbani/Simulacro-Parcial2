@@ -1,0 +1,16 @@
+[
+    {
+        "creador": "Bethesda",
+        "nroVersion": 67,
+        "genero": "RPG",
+        "titulo": "Skyrim",
+        "id": 1
+    },
+    {
+        "creador": "epic",
+        "nroVersion": 12,
+        "genero": "TERROR",
+        "titulo": "Fornai",
+        "id": 2
+    }
+]
